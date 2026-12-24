@@ -3,7 +3,7 @@
 
 package:
   name: r-mvord
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f8c12ef1e3e5207b14cd7bd039f2e343266152328312e038434d05ef8f7639c3
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
